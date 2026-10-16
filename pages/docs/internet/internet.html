@@ -44,7 +44,18 @@
 <article>
 
 <h2>Wi-Fi (Internet)</h2>
-<p>Try using <code>iwd &</code> and <code>vwctl</code>, maybe will work!</p>
+
+<p>use <code>iwctl</code> to connect internet</p>
+<p>The interactive prompt is then displayed with a prefix of <code>[iwd]#</code></p>
+
+<p>Connect to a network</p>
+<code>
+[iwd]# station list
+<br>
+[iwd]# station name get-networks
+[iwd]# station name connect "SSID"
+</code>
+
 </article>
 
 

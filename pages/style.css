@@ -386,3 +386,8 @@ img {
         animation-duration: 20s;
     }
 }
+
+.logo {
+    width: 25px;
+    height: 25px;
+}
