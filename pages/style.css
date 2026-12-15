@@ -1,9 +1,14 @@
+:root {
+    color-scheme: dark;
+}
+
 * {
     box-sizing: border-box;
 }
 
 html {
     background: #151515;
+    color-scheme: dark;
 }
 
 body {
@@ -17,7 +22,7 @@ body {
     padding: 0 24px;
 
     background: #151515;
-    color: #999;
+    color: #ddd;
 
     font-family:
         Arial,
@@ -92,10 +97,30 @@ body::after {
     }
 }
 
+.site-header {
+    padding: 42px 0 20px;
+    border-bottom: 1px solid #3a3a3a;
+}
+
+.site-header h1 {
+    margin: 0;
+    color: #fff;
+    font-size: 25px;
+    font-weight: normal;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 14px;
+    font-size: 12px;
+}
+
 header {
     padding: 42px 0 20px;
 
-    border-bottom: 1px solid #303030;
+    border-bottom: 1px solid #3a3a3a;
 }
 
 header nav {
@@ -104,7 +129,7 @@ header nav {
 
     margin-bottom: 38px;
 
-    color: #555;
+    color: #999;
 
     font-size: 12px;
 }
@@ -112,7 +137,7 @@ header nav {
 header h1 {
     margin: 0;
 
-    color: #ddd;
+    color: #fff;
 
     font-size: 25px;
     font-weight: normal;
@@ -121,14 +146,14 @@ header h1 {
 .tagline {
     margin: 3px 0 0;
 
-    color: #666;
+    color: #aaa;
 
     font-size: 12px;
 }
 
 a,
 a:visited {
-    color: #aaa;
+    color: #e0e0e0;
     text-decoration: none;
 }
 
@@ -145,7 +170,7 @@ article {
 article h1 {
     margin: 0 0 30px;
 
-    color: #ddd;
+    color: #fff;
 
     font-size: 21px;
     font-weight: normal;
@@ -154,7 +179,7 @@ article h1 {
 article h2 {
     margin: 42px 0 12px;
 
-    color: #ccc;
+    color: #f0f0f0;
 
     font-size: 16px;
     font-weight: normal;
@@ -163,7 +188,7 @@ article h2 {
 article h3 {
     margin: 25px 0 8px;
 
-    color: #aaa;
+    color: #ddd;
 
     font-size: 14px;
     font-weight: normal;
@@ -174,11 +199,11 @@ p {
 }
 
 strong {
-    color: #ccc;
+    color: #fff;
 }
 
 small {
-    color: #555;
+    color: #999;
 }
 
 ul {
@@ -203,7 +228,7 @@ pre {
 
     background: #1c1c1c;
 
-    color: #bbb;
+    color: #eee;
 }
 
 pre {
@@ -214,9 +239,9 @@ pre {
 
     background: #101010;
 
-    border-left: 2px solid #333;
+    border-left: 2px solid #444;
 
-    color: #aaa;
+    color: #ddd;
 
     font-size: 12px;
     line-height: 1.5;
@@ -226,9 +251,9 @@ blockquote {
     margin: 18px 0;
     padding-left: 14px;
 
-    border-left: 1px solid #555;
+    border-left: 1px solid #777;
 
-    color: #777;
+    color: #bbb;
 }
 
 input,
@@ -244,9 +269,9 @@ select {
 
     background: #111;
 
-    border: 1px solid #383838;
+    border: 1px solid #555;
 
-    color: #bbb;
+    color: #eee;
 
     outline: none;
 }
@@ -254,7 +279,7 @@ select {
 input[type="search"]:focus,
 input[type="text"]:focus,
 select:focus {
-    border-color: #666;
+    border-color: #aaa;
 }
 
 button {
@@ -262,16 +287,16 @@ button {
 
     background: #222;
 
-    border: 1px solid #444;
+    border: 1px solid #555;
 
-    color: #bbb;
+    color: #eee;
 
     cursor: pointer;
 }
 
 button:hover {
-    background: #292929;
-    color: #eee;
+    background: #2e2e2e;
+    color: #fff;
 }
 
 #package-list {
@@ -280,14 +305,14 @@ button:hover {
 
     list-style: none;
 
-    border-top: 1px solid #303030;
+    border-top: 1px solid #3a3a3a;
 }
 
 #package-list li {
     margin: 0;
     padding: 8px 0;
 
-    border-bottom: 1px solid #252525;
+    border-bottom: 1px solid #2a2a2a;
 
     font-family:
         "DejaVu Sans Mono",
@@ -298,11 +323,11 @@ button:hover {
 }
 
 #package-list li:hover {
-    background: #191919;
+    background: #1d1d1d;
 }
 
 #package-list a {
-    color: #aaa;
+    color: #e0e0e0;
 }
 
 #package-list a:hover {
@@ -321,30 +346,30 @@ th,
 td {
     padding: 7px 8px;
 
-    border-bottom: 1px solid #292929;
+    border-bottom: 1px solid #333;
 
     text-align: left;
 }
 
 th {
-    color: #ccc;
+    color: #fff;
     font-weight: normal;
 }
 
 .github-button {
-    color: #777;
+    color: #bbb;
 }
 
 .github-button:hover {
-    color: #ddd;
+    color: #fff;
 }
 
 footer {
     padding: 18px 0;
 
-    border-top: 1px solid #303030;
+    border-top: 1px solid #3a3a3a;
 
-    color: #555;
+    color: #999;
 
     font-size: 11px;
 }
@@ -355,7 +380,7 @@ img {
 }
 
 ::selection {
-    background: #444;
+    background: #555;
     color: #fff;
 }
 
