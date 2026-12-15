@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="../assets/favicon.png">
+    <title>Volkrig OS</title>
+
+    <link rel="stylesheet" href="../style.css">
+</head>
+
+<body>
+
+<div id="site-header"></div>
+
+
+<article>
+
+<h2>packages</h2>
+
+<p>First, to install packages you will need</p>
+<code>wget and vpkg (Default for the system)</code>
+<p>Check for wifi using <code>ip a</code></p>
+<h3>Having problems with internet? <a href="internet.html">Click here!</a></h3>
+<p>Let's install apt for example</p>
+<code>
+wget -o apt https://raw.githubusercontent.com/pietroago/volkrigOS/refs/heads/main/packages/x86/apt.vpkg
+vpkg -i ./apt.vpkg
+</code>
+<p>And now, you have apt, but for anothers packages you can use our <a href="https://github.com/VolkrigOS/Website/tree/main/packages">official repository</a> or another repository</p>
+</article>
+
+
+<footer>
+
+</footer>
+
+
+<script src="../script.js"></script>
+
+</body>
+</html>

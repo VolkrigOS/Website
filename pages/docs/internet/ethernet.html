@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="../assets/favicon.png">
+    <title>Volkrig OS</title>
+
+    <link rel="stylesheet" href="../../style.css">
+</head>
+
+<body>
+
+<div id="site-header"></div>
+
+
+<article>
+
+<h2>Wi-Fi (Ethernet)</h2>
+<p>If you run <code>ip a</code>, probably will return something like this</p>
+<pre>
+1: lo: LOOPBACK mtu 65536 qdisc noop state DOWN qlen 1000
+    link/loopback  00:00:00:00:00:00 brd  00:00:00:00:00:00
+2: example: <BROADCAST,MULTICAST> mtu 1500 qdisc noop state DOWN qlen 1000
+    link/ether  12:12:2:12:12:12 brd  ff:ff:ff:ff:ff:ff
+</pre>
+
+<p>Then, run:
+    <pre>
+volkrigos :: root@ /root
+❯ dhcpcd # Set the IPs
+volkrigos :: root@ /root
+❯ echo "nameserver 8.8.8.8\nnameserver 8.8.4.4" > /etc/resolv.conf
+# DNS for searching
+    </pre>
+</p>
+
+<p>And then, use <code>ping google.com</code> to check.</p>
+</article>
+
+
+<footer>
+
+</footer>
+
+
+<script src="../../script.js"></script>
+
+</body>
+</html>
